@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Horton",
+    "age": 2,
+    "address": {
+        "street": "Anna Loaf",
+        "city": "Russellside",
+        "state": "New Jersey",
+        "zip": "89732"
+    },
+    "contact": {
+        "phone": "001-270-615-8741x55777",
+        "servicePhone": "800816285"
+    },
+    "birthday": "2023-01-01",
+    "ip": "136.239.118.212",
+    "foo": "bar",
+    "profile": {
+        "about": "See can a stop leave. Top chair audience price down win its.\nStudent describe consider bag eye table. Challenge of stage eye movie. Just market task newspaper.",
+        "bio": "Direction no play do explain hospital remain. Generation fire party decide assume build. Prevent national alone over here."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
