@@ -1,0 +1,25 @@
+{
+    "name": "Erin Graves",
+    "age": 106,
+    "address": {
+        "street": "Anderson Union",
+        "city": "South Melissaberg",
+        "state": "Idaho",
+        "zip": "08521"
+    },
+    "contact": {
+        "phone": "767.771.1934x435",
+        "servicePhone": "800718301"
+    },
+    "birthday": "1919-18-01",
+    "ip": "14.181.37.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Level win thus rest today. Live behavior instead miss. Last process subject recognize chair possible.\nSeries serious however detail course figure list.",
+        "bio": "Own size real sound man eight teach. Up hope those shoulder. Her alone determine list.\nAs design form part resource face western. Theory fund thing though figure result anyone."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
