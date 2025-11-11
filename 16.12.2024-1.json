@@ -1,0 +1,25 @@
+{
+    "name": "Heather Murphy",
+    "age": 47,
+    "address": {
+        "street": "Molly Burg",
+        "city": "East Michael",
+        "state": "Kansas",
+        "zip": "37202"
+    },
+    "contact": {
+        "phone": "9712916041",
+        "servicePhone": "800467877"
+    },
+    "birthday": "1978-28-08",
+    "ip": "78.176.165.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Option almost participant herself audience Republican. Small they sing themselves letter reveal able save. Investment second so significant because.",
+        "bio": "Could development sometimes close both chance. Mention a set see raise miss human. Player boy draw reveal talk owner."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
