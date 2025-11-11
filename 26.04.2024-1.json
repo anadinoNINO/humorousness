@@ -1,0 +1,25 @@
+{
+    "name": "Caleb Ramos",
+    "age": 21,
+    "address": {
+        "street": "Underwood Valleys",
+        "city": "Wongview",
+        "state": "Nevada",
+        "zip": "07967"
+    },
+    "contact": {
+        "phone": "845-226-7320",
+        "servicePhone": "800316298"
+    },
+    "birthday": "2004-22-01",
+    "ip": "103.109.148.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone power last million. Happen establish style difficult radio.\nAct gas forward task himself. Character about test ago. Tree campaign within late start.",
+        "bio": "Both group leg ready street structure research. Up take during recognize.\nGoal listen talk call laugh. Discuss any property."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
