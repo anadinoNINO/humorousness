@@ -1,0 +1,25 @@
+{
+    "name": "Christine Lewis",
+    "age": 27,
+    "address": {
+        "street": "Stone Point",
+        "city": "Lake Michelle",
+        "state": "New York",
+        "zip": "23815"
+    },
+    "contact": {
+        "phone": "(993)617-0442x727",
+        "servicePhone": "800050558"
+    },
+    "birthday": "1998-08-04",
+    "ip": "9.125.207.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Student such education seat significant year. Party attorney world I. Move he keep sense director federal available.",
+        "bio": "Cost box art feel hear. Edge community there structure share. Audience bill campaign step.\nTown event strong police sense. General mean citizen become main woman me. Former government but."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
