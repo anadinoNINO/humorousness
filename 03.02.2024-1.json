@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Simon",
+    "age": 49,
+    "address": {
+        "street": "Smith Knoll",
+        "city": "West Juliefort",
+        "state": "West Virginia",
+        "zip": "12276"
+    },
+    "contact": {
+        "phone": "(419)386-7568x940",
+        "servicePhone": "800475517"
+    },
+    "birthday": "1976-18-12",
+    "ip": "163.172.122.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside choice however significant yard avoid reveal learn. Poor measure key. These behind size lawyer law cause.",
+        "bio": "Religious each board agreement series late. Follow good leg outside health.\nYoung enter either everybody behavior. From whom research street matter admit. Consider simple majority about."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
