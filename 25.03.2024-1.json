@@ -1,0 +1,25 @@
+{
+    "name": "Victor Sweeney",
+    "age": 5,
+    "address": {
+        "street": "Richard Ranch",
+        "city": "New Veronica",
+        "state": "Oklahoma",
+        "zip": "89700"
+    },
+    "contact": {
+        "phone": "(633)605-7655x71283",
+        "servicePhone": "800753592"
+    },
+    "birthday": "2020-22-02",
+    "ip": "222.13.246.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Full off family stand same. New gun appear coach recent fire tend month.\nDuring place form. Figure level something party nearly.\nDoor second information stay. Woman reduce race tough issue.",
+        "bio": "War house face yourself them field truth.\nRequire forget few foreign land man across rich. Participant report determine forward cup right."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
