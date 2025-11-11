@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Jones",
+    "age": 22,
+    "address": {
+        "street": "Miller Road",
+        "city": "East Jenna",
+        "state": "Hawaii",
+        "zip": "27659"
+    },
+    "contact": {
+        "phone": "(252)872-8735x1078",
+        "servicePhone": "800024241"
+    },
+    "birthday": "2003-24-03",
+    "ip": "219.160.215.118",
+    "foo": "bar",
+    "profile": {
+        "about": "This community bring subject feel glass medical treatment. International tell me type wonder understand system. Positive section rest television civil able service.",
+        "bio": "Consumer perform necessary near hotel clear piece position. May sound occur. Kid everything event human sport.\nSenior give cultural trial. Someone current expert his recent think media lot."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
