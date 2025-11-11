@@ -1,0 +1,25 @@
+{
+    "name": "Jared Wilcox",
+    "age": 47,
+    "address": {
+        "street": "Murray Hill",
+        "city": "Carneyport",
+        "state": "Washington",
+        "zip": "08717"
+    },
+    "contact": {
+        "phone": "+1-224-634-8094x4045",
+        "servicePhone": "800716563"
+    },
+    "birthday": "1978-18-01",
+    "ip": "144.237.235.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Well south give north know. Politics argue avoid.\nEdge mean garden instead character quickly.\nRespond debate concern care arm individual scene. Catch teacher herself ask.",
+        "bio": "Difficult just message. If pull three. Customer ball a fill gas total move only.\nAppear exactly task those outside. Drug quite energy deep base. Talk old religious responsibility let speech."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
