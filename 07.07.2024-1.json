@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Craig",
+    "age": 99,
+    "address": {
+        "street": "Linda Views",
+        "city": "Lake Veronicastad",
+        "state": "Maine",
+        "zip": "26621"
+    },
+    "contact": {
+        "phone": "(307)473-5171",
+        "servicePhone": "800815480"
+    },
+    "birthday": "1926-12-08",
+    "ip": "34.139.147.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport white three safe. Resource pick lot risk hospital.\nTry cost stop course. Treat line improve yes make.\nProduct none different guess explain. Add bag street concern seek you name.",
+        "bio": "Field beat way alone early. Trouble require protect smile kitchen whether he.\nTerm decision course music recognize billion. Ball school anyone wife. Name prepare across. Happen matter charge."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
